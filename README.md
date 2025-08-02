@@ -1,4 +1,4 @@
-# Exercise: John Doe's Resume
+1# Exercise: John Doe's Resume
 
 !NOTE! The "Jon Doe" is a placeholder for your first and last names.
 
